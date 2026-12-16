@@ -2,9 +2,9 @@
   "appName": "Kodi APK Builder",
   "packageName": "de.dave.kodibuilder",
   "versionName": "0.9.0-rc1",
-  "versionCode": 32,
-  "apkUrl": "https://github.com/davelg-cmd/Kodi-APK-Builder-Updates/releases/download/builder-v32/Kodi.APK.Builder.apk",
-  "releaseNotes": "Automatisch veröffentlichter Build 32",
+  "versionCode": 33,
+  "apkUrl": "https://github.com/davelg-cmd/Kodi-APK-Builder-Updates/releases/download/builder-v33/Kodi.APK.Builder.apk",
+  "releaseNotes": "Automatisch veröffentlichter Build 33",
   "mandatory": false,
   "status": "published"
 }
