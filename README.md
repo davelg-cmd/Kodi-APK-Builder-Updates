@@ -1,12 +1,14 @@
 # Kodi APK Builder
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/davelg-cmd/Kodi-APK-Builder-Updates/main/images/kodi-apk-builder-icon.svg" alt="Kodi APK Builder App Icon" width="220">
+  <br>
   <strong>Deine Kodi-APK. Direkt auf Android erstellt.</strong><br>
   Kodi anpassen und als installierbare APK bereitstellen – ohne Android Studio auf dem Smartphone.
 </p>
 
 <p align="center">
-  <a href="https://github.com/davelg-cmd/Kodi-APK-Builder-Updates/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/davelg-cmd/Kodi-APK-Builder-Updates?display_name=tag&style=for-the-badge&color=E8873A"></a>
+  <a href="https://github.com/davelg-cmd/Kodi-APK-Builder-Updates/releases/latest"><img alt="Latest Release" src="https://img.shields.io/badge/Build-35-E8873A?style=for-the-badge"></a>
   <a href="https://github.com/davelg-cmd/Kodi-APK-Builder-Updates/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/davelg-cmd/Kodi-APK-Builder-Updates/total?style=for-the-badge&color=343A40"></a>
   <img alt="Android" src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
   <img alt="Status" src="https://img.shields.io/badge/Status-Release%20Candidate-orange?style=for-the-badge">
@@ -17,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/davelg-cmd/Kodi-APK-Builder-Updates/releases/latest/download/Kodi.APK.Builder.apk"><strong>⬇ Kodi APK Builder herunterladen</strong></a>
   <br>
-  <sub>Android-Installationsdatei · ca. 9 MB · Release-Version 0.9.0-rc1</sub>
+  <sub>Android-Installationsdatei · ca. 9 MB · Release-Version 0.9.0-rc1 · Build 35</sub>
 </p>
 
 Die jeweils aktuelle APK liegt im Bereich [Releases](https://github.com/davelg-cmd/Kodi-APK-Builder-Updates/releases). Die Datei wird signiert bereitgestellt.
@@ -71,6 +73,7 @@ Dieses öffentliche Repository dient ausschließlich der Verteilung:
 - veröffentlichte Builder-APKs
 - GitHub-Releases und Versionshistorie
 - öffentliches Update-Manifest
+- öffentliches App-Icon für Präsentationen
 
 Der Quellcode und die Build-Konfiguration bleiben im [privaten Entwicklungsrepository](https://github.com/davelg-cmd/KODi-Build-APK-creator) und werden hier nicht veröffentlicht.
 
