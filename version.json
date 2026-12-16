@@ -1,0 +1,9 @@
+{
+  "appName": "Kodi APK Builder",
+  "packageName": "de.dave.kodibuilder",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "apkUrl": "",
+  "releaseNotes": "Initial update channel setup.",
+  "mandatory": false
+}
